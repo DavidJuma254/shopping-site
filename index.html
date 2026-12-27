@@ -617,13 +617,13 @@
         <div class="cart-item" data-id="${product.id}">
           <div class="cart-item-img"><i class="fas ${product.icon}" style="font-size: 1.6rem;"></i></div>
           <div class="cart-item-details">
-            <div class="cart-item-title">${product.name}</div>
-            <div class="cart-item-price">$${product.price.toFixed(2)}</div>
+            <div class="cart-item-title">sh{product.name}</div>
+            <div class="cart-item-price">sh{product.price.toFixed(2)}</div>
             <div class="cart-qty">
-              <button class="qty-btn" data-action="dec" data-id="${product.id}">−</button>
-              <span>${cartItem.quantity}</span>
-              <button class="qty-btn" data-action="inc" data-id="${product.id}">+</button>
-              <button class="remove-item" data-action="remove" data-id="${product.id}"><i class="fas fa-trash-alt"></i></button>
+              <button class="qty-btn" data-action="dec" data-id="sh{product.id}">−</button>
+              <span>sh{cartItem.quantity}</span>
+              <button class="qty-btn" data-action="inc" data-id="sh{product.id}">+</button>
+              <button class="remove-item" data-action="remove" data-id="sh{product.id}"><i class="fas fa-trash-alt"></i></button>
             </div>
           </div>
           <div style="font-weight:600;">$${itemTotal.toFixed(2)}</div>
@@ -631,7 +631,7 @@
       `;
     }
     cartItemsContainer.innerHTML = itemsHtml;
-    cartTotalSpan.textContent = `$${total.toFixed(2)}`;
+    cartTotalSpan.textContent = `sh{total.toFixed(2)}`;
 
     // attach event listeners for cart item buttons
     document.querySelectorAll('.qty-btn').forEach(btn => {
